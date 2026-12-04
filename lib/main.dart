@@ -1,5 +1,3 @@
-import 'package:firebase_core/firebase_core.dart';
-import 'firebase_options.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -18,10 +16,7 @@ import 'app/app_theme.dart';
 import 'constants/app_colors.dart';
 
 Future<void> main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
-  );
+ 
   AppModel appModel = Get.put(AppModel(), permanent: true);
   Get.put(AuthController());
   Get.put(ThemeController(), permanent: true);
